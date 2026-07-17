@@ -4,7 +4,7 @@
 # Then: pip install -r requirements-paper.txt
 
 # Core dependencies (pinned for reproducibility)
-torch==2.8.0
+torch==2.13.0
 numpy==2.3.3
 
 # Optional dependencies for experiments
